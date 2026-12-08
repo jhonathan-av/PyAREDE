@@ -1,0 +1,39 @@
+(
+( Gravacao de .PWF - CART
+( Versao do Anarede: 12.00.01
+( Data e Hora da Gravacao: 17/05/2026 - 13:09:12                                                           
+(
+TITU
+Caso Sistema Teste 5 Barras                                                     
+DBAR
+(Num)OETGb(   nome   )Gl( V)( A)( Pg)( Qg)( Qn)( Qm)(Bc  )( Pl)( Ql)( Sh)Are(Vf)M(1)(2)(3)(4)(5)(6)(7)(8)(9)(10
+    1 L101Maq1          1017 -9.  10.69.02-26.79.097    30                 11000                                   
+    2 L202Maq2          10251.58212.969.02-100. 100.    30                 11000                                   
+   10 L 01Barra_Term_1  1013-10.                                           11000                                   
+   20 L 02Barra_Term_2  1007-6.5                                           11000                                   
+   30 L 01Barra_PQ      1000-14.                           220.   0.       11000                                   
+99999
+DLIN
+(De )d O d(Pa )NcEPM( R% )( X% )(Mvar)(Tap)(Tmn)(Tmx)(Phs)(Bc  )(Cn)(Ce)Ns(Cq)(1)(2)(3)(4)(5)(6)(7)(8)(9)(10 (U) Uop
+    1        10 1       .1   20.                                99999999  9999
+    2        20 1       .1    7.                                99999999  9999
+   10        20 1           3.75       1.05                     400.480.  400.                                 1   1
+   10        20 2       .1   14.         .9                     99999999  9999                                 1   1
+   10        30 1       1.    6.  1.22                          350.420.  350.
+   10        30 2       1.    6.  1.22                          350.420.  350.
+99999
+DGEI
+(Num) OA Gr E(U)UOpUOn( Pg)( Qg)( Qn)( Qm)       ( Xd)( Xq)( Xl) (fp)( Sn)(Ptu )(Pmn )( R )( Fp)(FpR)(IdCurvaPts)UOT AgS AgT Tip (NBA)Nc M
+    1  S  1 L  1  1  1   0.10.31-26.79.097         1.8  1.7  .15  .95 28.5  28.5    5.   5. .1E8 .1E8              1                      
+99999
+DGER
+(No ) O (Pmn ) (Pmx ) ( Fp) (FpR) (FPn) (Fa) (Fr) (Ag) ( Xq) (Sno) (Est)
+    1       5.    10.    0.  100.                                     5.
+    2      10.   100.    0.  100.                                     0.
+99999
+DGBT
+(G ( kV)
+02   69.
+01  13.8
+99999
+FIM

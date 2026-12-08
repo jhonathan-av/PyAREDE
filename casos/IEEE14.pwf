@@ -1,0 +1,75 @@
+TITU
+****   Sistema teste de 14 barras - IEEE  ****                                  
+DOPC IMPR
+(Op) E (Op) E (Op) E (Op) E (Op) E (Op) E (Op) E (Op) E (Op) E (Op) E
+QLIM L NEWT L LFDC L RCVG L RMON L NOVO L MFCT L PMIN L INMN L UNPG L
+99999
+DCTE
+(Mn) ( Val) (Mn) ( Val) (Mn) ( Val) (Mn) ( Val) (Mn) ( Val) (Mn) ( Val) 
+BASE   100. DASE   100. TEPA     .1 EXST     .4 TETP     .5 TBPA     5.
+TLPP     1. TEPR     .1 QLST     .4 TLPR     1. TLPQ     2. TSBZ    .01
+TSBA     5. ASTP    .05 VSTP     .1 TLVC     .5 TLTC     .1 TSFR  .1E-7
+ZMAX   500. TLPV     .5 VDVM   150. VDVN    50. TUDC    .01 TADC    .01
+PGER    30. TPST     .1 VFLD    70. ZMIN    .01 HIST    470 LFIT     10
+ACIT     30 LFCV      1 DCIT     10 VSIT     10 LPIT     20 LFLP      5
+PDIT     10 LCRT     24 LPRT     60 CSTP     5. ASDC     1.
+ICIT     30 DMAX      5 FDIV     2. ICMN    .05 VART     5. TSTP     32
+ICMV     .5 APAS    90. CPAR    70. VAVT     2. VAVF     5. VMVF    15.
+VPVT     2. VPVF     5. VPMF    10. VSVF    20. VINF     1. VSUP     1.
+TLSI     0. NDIR    20. STTR     5. TRPT   100. STIR     1. BFPO     1.
+LFPO     .1 TLMT     0. TLMF     0. TLMG     0. PARS    10.            
+99999
+DBAR
+(Num)OETGb(   nome   )Gl( V)( A)( Pg)( Qg)( Qn)( Qm)(Bc  )( Pl)( Ql)( Sh)Are(Vf)M(1)(2)(3)(4)(5)(6)(7)(8)(9)(10
+    1 L2ATBARRA-1       1000  0. 219.-21.1-999999999                       11000                                   
+    2 L1ATBARRA-2       1000 -5.  40.  50. -40.  50.       21.7 12.7       11000                                   
+    3 L1ATBARRA-3       1000-13.   0.  40.   0.  40.       94.2  19.       11000                                   
+    4 L ATBARRA-4        956-11.                           47.8 -3.9       11000                                   
+    5 L ATBARRA-5        958-9.1                            7.6  1.6       11000                                   
+    6 L1BTBARRA-6       1000-15.   0.14.19  -6.  24.       11.2  7.5       11000                                   
+    7 L BTBARRA-7        984-14.                                           11000                                   
+    8 L1BTBARRA-8       1000-14.   0.8.923  -6.  24.                       11000                                   
+    9 L BTBARRA-9        979-16.                           29.5 16.6  19.  11000                                   
+   10 L BTBARRA-10       975-16.                             9.  5.8       11000                                   
+   11 L BTBARRA-11       984-16.                            3.5  1.8       11000                                   
+   12 L BTBARRA-12       984-16.                            6.1  1.6       11000                                   
+   13 L BTBARRA-13       978-16.                           13.5  5.8       11000                                   
+   14 L BTBARRA-14       959-17.                           14.9   5.       11000                                   
+99999
+DLIN
+(De )d O d(Pa )NcEPM( R% )( X% )(Mvar)(Tap)(Tmn)(Tmx)(Phs)(Bc  )(Cn)(Ce)Ns(Cq)(1)(2)(3)(4)(5)(6)(7)(8)(9)(10 (U) Uop
+    1         2 1    1.938 5.917  5.28                          210.210.  210.
+    1         5 1    5.40322.304  4.92                          100.100.  100.
+    2         3 1    4.69919.797  4.38                          100.100.  100.
+    2         4 1    5.81117.632  3.74                          100.100.  100.
+    2         5 1    5.69517.388   3.4                          100.100.  100.
+    3         4 1    6.70117.103  3.46                          100.100.  100.
+    4         5 1    1.335 4.211  1.28                          250.250.  250.
+    4         7 1         20.912       .978                      50. 50.   50.                                 1   1
+    4         9 1         55.618       .969                     100.100.  100.                                 1   1
+    5         6 1         25.202       .932                     100.100.  100.                                 1   1
+    6        11 1    9.498 19.89                                 25. 25.   25.
+    6        12 1   12.29125.581                                 50. 50.   50.
+    6        13 1    6.61513.027                                 55. 55.   55.
+    7         8 1         17.615                                 50. 50.   50.
+    7         9 1         11.001                                100.100.  100.
+    9        10 1    3.181  8.45                                100.100.  100.
+    9        14 1   12.71127.038                                100.100.  100.
+   10        11 1    8.20519.207                                150.150.  150.
+   12        13 1   22.09219.988                                 60. 60.   60.
+   13        14 1   17.09334.802                                 50. 50.   50.
+99999
+DGLT
+(G (Vmn) (Vmx) (Vmne (Vmxe
+ 0   .95  1.05   .95  1.05
+99999
+DINJ
+(No ) O ( Pinj)( Qinj)(SHfic)(FatPf)
+   13       18.     1.              
+99999
+DGBT
+(G ( kV)
+AT   69.
+BT  13.8
+99999
+FIM

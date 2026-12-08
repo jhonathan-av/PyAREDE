@@ -1,0 +1,41 @@
+﻿# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos temporarios
+.tmp/
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Configuracoes de IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+
+# Versoes antigas locais
+old/
+
+# Segredos e configuracoes locais
+.env
+.env.*
+*.key
+*.pem
+
+# Pacotes e distribuicao
+build/
+dist/
+*.egg-info/
+
+# Arquivos temporarios do Microsoft Office
+~$*
