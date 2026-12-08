@@ -33,6 +33,7 @@ O PyAREDE foi desenvolvido no contexto do Trabalho de Conclusão de Curso em Eng
 **Autor:** Jhonathan Alves Vieira  
 **Orientador:** Prof. Arthur Neves de Paula  
 **Instituição:** Universidade Federal de Itajubá (UNIFEI), Campus de Itabira
+
 **Ano:** 2026
 
 ## Licença
