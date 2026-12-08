@@ -1,27 +1,4 @@
-"""Interface principal do PyAREDE.
 
-Este módulo reúne duas janelas gráficas:
-
-* :class:`AppExecucaoAnarede`, responsável por selecionar e validar os
-  arquivos, preparar a execução e coordenar a geração dos resultados;
-* :class:`AppAnaliseResultados`, responsável por carregar as planilhas
-  consolidadas e produzir análises por barra, circuito ou caso.
-
-O cálculo elétrico não é realizado neste módulo. As rotinas de criação dos
-casos, chamada do ANAREDE, leitura dos relatórios RBAR/RLIN e exportação para
-Excel são importadas de ``fncs.py``. Os comandos EXLF e RELA são definidos em
-``pwf_enums.py``.
-
-Fluxo principal:
-    entradas -> validação -> geração dos cenários -> ANAREDE -> relatórios
-    -> classificação -> Excel -> gráficos.
-
-Observação de concorrência:
-    a execução longa ocorre em uma thread secundária para não bloquear a
-    janela. As caixas de diálogo finais são encaminhadas à thread do Tkinter
-    por ``after``. Em uma evolução futura, todas as alterações de widgets
-    feitas pelo worker também devem ser encaminhadas por ``after``.
-"""
 # ============================================================
 # IMPORTAÇÕES E DEPENDÊNCIAS
 # ============================================================
